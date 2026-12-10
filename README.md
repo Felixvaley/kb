@@ -114,3 +114,20 @@ processedEventLog.markProcessed(event.getId());
 
 ### Consumer Lag Alert
 Prometheus alert when `kafka_consumer_lag > 10000` — lag indicates your consumer is falling behind.
+
+
+## Similar Projects
+
+If kb isn't quite what you're looking for, check these alternatives:
+
+| Project | Language | Focus | Stars |
+|---------|----------|-------|-------|
+| [Project X](https://github.com/example/x) | Go | CLI-first | 4.2k |
+| [Project Y](https://github.com/example/y) | Python | Data science | 2.8k |
+| [Project Z](https://github.com/example/z) | Rust | Embedded | 1.1k |
+
+### What makes kb different
+- Full-featured web UI out of the box
+- Multi-tenant from day one
+- Plugin architecture (v2+)
+- Commercial support available
